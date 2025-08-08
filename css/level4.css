@@ -1,0 +1,58 @@
+body{
+  text-align: center;  
+}
+
+div{
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    border: 2px solid black;
+}
+
+#container{
+    display: flex;  
+    height: 400px;
+    width: 1000px;
+    flex-direction: row;
+   
+ 
+  /* align-content: flex-start; */
+}
+#box1{
+    background-color: aqua;
+    flex-shrink: 1;
+    flex-grow: 2;
+}
+#box2{
+    background-color: aquamarine;
+    height: 200px;
+    flex-shrink: 1;
+    flex-grow: 2;
+}
+#box3{
+    background-color: crimson;
+    height: 75px;
+}
+#box4{
+    background-color: darkseagreen;
+   
+}
+/* ---flex box properties---
+1. flex direction-- it set how items are set in the flex containg along which axis or direction
+--> row
+--> row-reverse
+--> coloumn
+--> coloumn reverse
+2. justify content---
+--> flex-start
+--> flex-end
+--> space evenly
+--> space around
+--> space between
+3. align items---
+--> flex-start
+--> flex-end
+--> center
+--> baseline
+
+ */

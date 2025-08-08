@@ -1,0 +1,19 @@
+#rotate{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+}
+#rotate:hover{
+    animation-name: rotatess;
+    animation-duration: 0.7s;
+    /* animation-direction: alternate; */
+}
+  @keyframes rotatess {
+    0% {
+    transform: rotate(0);
+    }
+    100% {
+
+      transform: rotate(360deg);
+    }
+  }

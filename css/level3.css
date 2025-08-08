@@ -1,0 +1,59 @@
+/* #box1{
+    height: 100px;
+    width: 100px;
+    background-color: bisque;
+    font-size: 30px;
+
+}
+#box2{
+    height: 100vh;
+    width: 50%;
+    background-color: aqua;
+    font-size: .78em;
+    
+} */
+/* position property in css 
+  1- static  by default set it position is not either left ,right,top,bottom or z-axis
+  2- relative it means a element is relative to itself here left,right,top,bottom,and z-axis will work 
+  3-absolute it means it absolute to its nearest positioned ancestor if it doesn't have any positioned ancestor 
+  then it relative to its body
+  4- fixed   position relative to the browser
+  5- sticky- position based on user scroll position*/
+h1{
+    text-align: center;
+}
+  div{
+    height: 100px;
+    width: 100px;
+   
+    display: inline-block;
+    border: 2px solid black;
+    font-size: 200%;
+
+  }
+  #box1{
+    background-image: url("city_photo.jpg");
+    background-size: cover;
+  }
+
+  #box2{
+    background-image: url("desert_photo.jpg") ;
+    background-size: contain;
+    
+  }
+  #box3{
+    background-image: url("mountain_photo.jpg");
+    background-size: cover;
+  }
+  #box4{
+    background-image:url("snow_photo.jpg") ;
+    background-size: contain;
+  }
+  /* background image - it is use to give a background to the element */
+  /* background size- it is use to set the size of the background image 
+  it is useful when we ser background image 
+  for background size we have three value -- 
+  cover - it will fit whole image in the background not enlarged.
+  contain- it will contain the whole image in the background it will be repeat if it is not fit in the background.
+  auto - it will set the background size to auto  by default it is auto*/  
+

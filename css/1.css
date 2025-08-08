@@ -1,0 +1,51 @@
+h1{
+    text-align: center;
+    text-decoration: underline red;
+   
+}
+
+p{
+    text-align: justify;
+    line-height: 16px;
+}
+/* font weight and font family */
+/* #a{
+    font-weight: 300;
+    font-family: cursive;
+}
+#b{
+    font-weight: bolder;
+    font-family: ui-rounded;
+}
+
+#c{
+    font-weight: lighter;
+    font-family: sans-serif;
+}
+
+#d{
+    font-weight: 200;
+    font-family:'Courier New', Courier, monospace;
+}
+#e{
+    font-weight: 700;
+    font-family: cursive;
+} */
+
+/* #a{
+    font-size: 200px;
+} */
+
+/* text transform property -> it is used to control the case of the text */
+#one{
+    text-transform: capitalize;
+}
+#two{
+    text-transform: uppercase;
+}
+#three{
+    text-transform: lowercase;
+}
+#four{
+    text-transform:none;
+}

@@ -1,0 +1,10 @@
+#box{
+    height: 150px;
+    width: 150px;
+    position: fixed;
+    right : 0px;
+    bottom: 0px;
+    background-image: url(snow_photo.jpg);
+    background-size: cover;
+    color:magenta;
+}

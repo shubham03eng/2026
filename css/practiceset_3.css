@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    color: white;
+   text-transform: capitalize;
+   text-decoration: none;
+   
+}
+
+
+#nav{
+    text-align: justify;
+    height: 60px; 
+    background-color: #0f1111;
+    color: rgb(239,178,80);
+
+}
+#search{
+    padding-top: 2px;
+    background-color: rgb(239, 178, 80);
+    ;
+}
+.box{
+    padding-top: 2px;
+    color: black;
+}
+a{
+    padding-top: 2px;
+    margin: 150px;
+}

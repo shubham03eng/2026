@@ -1,0 +1,29 @@
+.loader{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 20px solid rgba(118, 177, 244, 0.619);
+    display: flex;
+    border-top: 20px solid rgba(237, 151, 23, 0.619);
+    justify-content: center;
+    position: absolute;
+    left: 40%;
+    top: 40%;
+     animation-name:spinn;
+     animation-duration: 1s;
+    animation-timing-function: ease-out;
+     animation-delay: 0s;
+    animation-iteration-count:infinite;
+    animation-direction:normal ;
+    /* animation: spinn 1s 0s infinite normal; */
+}
+
+@keyframes spinn {
+    from{
+        transform:rotate(0)
+    }
+    to{
+        transform:rotate(360deg)   
+     }
+}
+

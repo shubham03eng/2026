@@ -1,0 +1,87 @@
+/* box model in css 
+height, width , padding , margins,border*/
+/* we can control the hight of div or  paragraph, heading,boxes or elese using height properties */
+/* #box1{
+    font-size: 10PX;
+    height: 50px;
+    width: 50px;
+    background-color: pink;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 3px;  
+    padding-left:5px ;
+    padding-right:5px ;
+    padding-top:10px;
+    padding-bottom:10px;
+  
+}
+
+/* border property */
+/* #box2{
+    font-size: 10PX;
+    background-color:aquamarine ;
+    height: 50px;
+    width: 50px; */
+    /* border-width: 0.5px;
+    border-style: solid; */
+    /* border-color: rgb(88, 222, 237); */
+    /* border: thick double  #cb5c5c; */
+
+    /* shorthand - it is the way of writting the property in one line or we can say in a shortcut way */
+    /* way of writting shorthand border -  width style color */
+/*     
+    border:3px solid rgb(128, 115, 200); */
+
+    /* 'border radius' is to round the vertices of the border */
+    /* border-radius: 5px;
+    
+} */
+/* #box3{
+    font-size: 10PX;
+    background-color: aqua;
+    height: 50px;
+    width: 50px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 7px;
+    padding:5px 3px 5px 3px ;
+}
+ */ 
+
+/* padding- it is the space between the border and the content */
+/*  it has also a shorthand way it work in clockwise direction starting from top.
+      syntax- padding:top right bottom left ;*/
+
+
+      /* display property 
+      1- block element ex- span  , button (it takes full space of the width) 
+      2- inline element ex- div  (it takes only space required by the element)
+      3- none -it is use to remove the element from the document flow it does not reserve the space in the document.
+      visiblity- it is used to hide the element from the document flow but it reserve the space in the document
+       
+      */
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color:rgba(255, 0, 0, 0.2);
+    display: inline-block;
+    margin: 25px;
+    padding: 25px;
+}
+#box2{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(255, 0, 0, 0.4);
+    display: inline-block;
+    margin: 25px;
+    padding: 25px
+}
+#box3{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(0, 255, 0, 0.4);
+    display: inline-block;
+    margin: 25px;
+    padding: 25px
+}

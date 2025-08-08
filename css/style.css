@@ -1,0 +1,46 @@
+ 
+ /* element selecto */
+ 
+body {
+    background-color: #567568;
+}
+
+h1 {
+    color: #C9B1BD;
+}
+
+p {
+    color: rgb(242, 250, 10);
+}
+
+button {
+    color: rgba(19, 132, 225, 0.458);
+    background-color: #7F9172;
+} 
+ /* id selector */
+#hello{
+    color: #C9B1BD;
+    font-size: larger;
+    font-style: italic;
+}
+
+#i{
+    color: blue;
+}
+
+#am{
+    color: #fc1086;
+}
+#123{
+    color: aquamarine;
+}
+#click{
+    color: chocolate;
+background-color: #ffffff;
+
+}
+
+/* class selector */
+.C{
+    color: darkred;
+}
